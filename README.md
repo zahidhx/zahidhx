@@ -1,6 +1,6 @@
 <div align="center">
 
-# Zahid Hasan
+# Md Zahid Hasan
 
 **@zahidhx**
 
@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I'm **Zahid Hasan** (`zahidhx`), an AI specialist and WordPress expert from Bangladesh. I use AI tools to turn ideas into practical solutions, and I have basic knowledge of web and app development.
+I'm **Md Zahid Hasan** (`zahidhx`), an AI specialist and WordPress expert from Bangladesh. I use AI tools to turn ideas into practical solutions, and I have basic knowledge of web and app development.
 
 ## 🧠 What I Do
 
